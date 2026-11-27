@@ -1,0 +1,7 @@
+---
+title: "09/リベラリズム再説"
+abstract: 
+  リベラリズムに位置付けられる議論を学ぶ。リアリズムの概要を学習／復習したのちに、民主的平和論や実証研究の知見を紹介し、政治体制と安全保障の関係を議論する。また商業的平和論や相互依存論を学び、国境を超えた経済活動が平和をもたらし得る可能性を検討する。
+---
+
+{{< revealjs file="09_liberalism_slide.html" height="900px" class="ratio ratio-4x3" full-screen-link="true">}}

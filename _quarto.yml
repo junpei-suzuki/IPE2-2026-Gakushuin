@@ -41,6 +41,7 @@ website:
           - text: "08/リアリズム再説"
             href: 08_realism.qmd
           - text: "09/リベラリズム再説"
+            href: 09_liberalism.qmd
       - section: 開発
         contents:
           - text: "10/国家の産業政策"
