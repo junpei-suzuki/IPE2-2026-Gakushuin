@@ -1595,7 +1595,7 @@
     "href": "08_realism_slide.html#相対的利益論-1",
     "title": "08/リアリズム再説",
     "section": "相対的利益論",
-    "text": "相対的利益論\n国家は主に相対的な利益の最大化を目指して行動するとの立場\n\nグリエコの定式化1\n国家は以下で表される効用\\(U\\)の最大化をするべく行動\n\\[\nU = V - k(W-V)\n\\]\n\n\\(V\\)：自国の絶対的利益\n\\(W\\)：他国の絶対的利益\n\\(k\\)：自国の相対的利得に対する敏感性\n\n\\(k=0\\)ならば絶対的利益だけを気にする\n通常は\\(k&gt;0\\)なので相対的利益も気にする\n\n\n\n\n相対的利益論\n\n国家は大きなWinWinよりも相手に対して大きな差をつけることを優先\nしたがって、国際協調は難しい\n\n\nGrieco, J. M. (1988). Anarchy and the limits of cooperation: a realist critique of the newest liberal institutionalism. International Organization, 42(3), 485-507."
+    "text": "相対的利益論\n国家は主に相対的な利益の最大化を目指して行動するとの立場\n\nグリエコの定式化1\n国家は以下で表される効用\\(U\\)の最大化をするべく行動\n\\[\nU = V - \\underbrace{k(W-V)}_{相対的利益}\n\\]\n\n\\(V\\)：自国の絶対的利益\n\\(W\\)：他国の絶対的利益\n\\(k\\)：自国の相対的利得に対する敏感性\n\n\\(k=0\\)ならば絶対的利益だけを気にする\n通常は\\(k&gt;0\\)なので相対的利益も気にする\n\n\n\n\n相対的利益論\n\n国家は大きなWinWinよりも相手に対して大きな差をつけることを優先\nしたがって、国際協調は難しい\n\n\nGrieco, J. M. (1988). Anarchy and the limits of cooperation: a realist critique of the newest liberal institutionalism. International Organization, 42(3), 485-507."
   },
   {
     "objectID": "08_realism_slide.html#敏感性の要因",
@@ -1616,7 +1616,7 @@
     "href": "08_realism_slide.html#マスタンドゥーノの事例研究mastanduno1991",
     "title": "08/リアリズム再説",
     "section": "マスタンドゥーノの事例研究1",
-    "text": "マスタンドゥーノの事例研究1\n80年代の時期支援戦闘機（FSX）開発計画を相対的利益論から分析\n\n主張：アメリカが相対的利益を追求した結果、FSX共同開発に制約\n\nFSX開発計画は本来は安全保障上両国に利益\nしかし横槍が入り開発が遅延し完成したF-2は高額化\n\n\nMastanduno, M. (1991). Do Relative Gains Matter America’s Response to Japanese Industrial Policy. International Security, 16(1), 73-113."
+    "text": "マスタンドゥーノの事例研究1\n80年代の時期支援戦闘機（FSX）開発計画を相対的利益論から分析\n\n主張：アメリカが相対的利益を追求した結果、FSX共同開発に制約\n\nFSX開発計画は本来は安全保障上両国に利益\nしかし横槍が入り開発が遅延し完成したF-2は高額化\n\n日本が自国開発→飛行機製造のノウハウ蓄積\n飛行機における日本と米国の差が縮まることは許容しにくい\n\n\n\nMastanduno, M. (1991). Do Relative Gains Matter America’s Response to Japanese Industrial Policy. International Security, 16(1), 73-113."
   },
   {
     "objectID": "08_realism_slide.html#背景",
@@ -1898,5 +1898,19 @@
       "安全保障",
       "09/リベラリズム再説"
     ]
+  },
+  {
+    "objectID": "08_realism_slide.html#先週のrpより-12",
+    "href": "08_realism_slide.html#先週のrpより-12",
+    "title": "08/リアリズム再説",
+    "section": "先週のRPより (1/2)",
+    "text": "先週のRPより (1/2)\n\n今回の講義で、経済制裁の性質を学び、メリットデメリットがある中で、なぜその国が経済制裁をするに至ったのかなど、新しい視点で捉えることができるようになった。\n\n\nエコノミック・ステートクラフトは経済的な圧力によって他国の行動を変える手段だと学んだ。一方で、相手国の反発や自国への経済的損失につながる可能性もあり、経済制裁には効果だけでなくリスクもあると感じた。\n\n\nエコノミック・ステートクラフトは効果がある一方、報復や貿易摩擦などのリスクを伴う点が興味深く、実際の事例でその限界や有効性を詳しく考察することができた。\n\n\n経済と安全保障\n\nエコノミック・ステートクラフト…経済的手段を用いて自国の意思を強制する手段\n経済制裁…国際社会全体の利益のために行われる経済的強制\n経済安全保障…他国の経済的強制に対抗する措置の総称\n\nES/経済制裁のメリット・デメリット\n\n少なくとも短期的には相手国の経済に打撃\nデメリット：\n\n跳ね返り\n回避\n相手の反発"
+  },
+  {
+    "objectID": "08_realism_slide.html#先週のrpより-22",
+    "href": "08_realism_slide.html#先週のrpより-22",
+    "title": "08/リアリズム再説",
+    "section": "先週のRPより (2/2)",
+    "text": "先週のRPより (2/2)\n\n今回の授業では、経済安全保障の重要性について学びました。最近の中国によるレアアースなどの輸出規制を考えると、日本も特定の国に依存しすぎない状況を作る必要があると感じました。\n\n\nコヘイン＝ナイの相互依存論（来週）\n\n依存関係がパワー分布を生み出す\n\n日本が中国にレアアースで依存→中国に有利なパワー\n\nしかし相互に依存している場合には安定につながる"
   }
 ]
