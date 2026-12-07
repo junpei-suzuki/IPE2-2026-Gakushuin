@@ -1,0 +1,7 @@
+---
+title: "10/国家の産業政策"
+abstract: 
+  国家が経済成長を目指すために行う産業政策を学ぶ。まず理論的背景として幼稚産業保護論と戦略的貿易理論を学び、産業政策がどのように正当化されるのかを学ぶ。また、産業政策の成否と国内政治の関係を考察する。
+---
+
+{{< revealjs file="10_industrial_slide.html" height="900px" class="ratio ratio-4x3" full-screen-link="true">}}

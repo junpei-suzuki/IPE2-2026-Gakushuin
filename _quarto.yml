@@ -45,6 +45,7 @@ website:
       - section: 開発
         contents:
           - text: "10/国家の産業政策"
+            href: 10_industrial.qmd
           - text: "11/国家の開発戦略"
           - text: "12/マクロ経済政策と国際金融"
           - text: "13/開発戦略の再編"
